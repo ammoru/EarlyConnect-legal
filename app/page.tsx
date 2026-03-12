@@ -81,6 +81,9 @@ export default function HomePage() {
         <a href="/data-safety" style={styles.navLink}>
           Data Safety
         </a>
+        <a href="/child-safety-standards" style={styles.navLink}>
+          Child Safety Standards
+        </a>
         <a href="/data-deletion" style={styles.navLink}>
           Data Deletion
         </a>
